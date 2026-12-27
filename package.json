@@ -2,6 +2,7 @@
   "name": "opencode-free-budget",
   "version": "0.1.0",
   "type": "module",
+  "license": "MIT",
   "exports": {
     ".": "./index.js",
     "./tui": "./tui.js"

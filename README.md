@@ -48,3 +48,8 @@ occurs, the plugin stores the observed limit per model and globally.
 - `index.js`: server part (hooks, event subscription, persistence).
 - `tui.js`: TUI part (`/free-status` dialog).
 - `free-budget.status.json`: generated at runtime in `~/.config/opencode/` for the TUI display.
+
+## License
+
+MIT
+
