@@ -1,0 +1,4 @@
+node_modules/
+free-budget.status.json
+*.log
+.DS_Store
